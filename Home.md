@@ -19,4 +19,4 @@ Welcome to the Saruch-VideoHosting-Client wiki!
 `Download:`
 [https://github.com/jamesheck2019/Saruch-VideoHosting-Client/releases](https://github.com/jamesheck2019/Saruch-VideoHosting-Client)
 
-![https://i.postimg.cc/P5CBx1cc/Saruch-Video-Hosting-Client-LWp-REN9-I5-R.png](https://i.postimg.cc/P5CBx1cc/Saruch-Video-Hosting-Client-LWp-REN9-I5-R.png)
+![https://i.postimg.cc/4d3BXwXs/Saruch-Video-Hosting-Client.png](https://i.postimg.cc/4d3BXwXs/Saruch-Video-Hosting-Client.png)
