@@ -1,5 +1,3 @@
-Welcome to the Saruch-VideoHosting-Client wiki!
-
 * [x] copy, move, rename, delete videos/folders
 * [x] upload download videos with a realtime progress tracking
 * [x] share videos
