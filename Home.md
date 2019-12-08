@@ -13,6 +13,8 @@
 * [x] set/delete video thumbnail
 * [x] grab video detailed information
 * [x] multi videos upload
+* [x] generate multi thumbnail image
+
 
 `Download:`
 [https://github.com/jamesheck2019/Saruch-VideoHosting-Client/releases](https://github.com/jamesheck2019/Saruch-VideoHosting-Client)
