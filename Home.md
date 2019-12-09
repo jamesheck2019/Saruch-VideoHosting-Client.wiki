@@ -14,6 +14,7 @@
 * [x] grab video detailed information
 * [x] multi videos upload
 * [x] generate multi thumbnail image
+* [x] portable no installation required
 
 
 `Download:`
